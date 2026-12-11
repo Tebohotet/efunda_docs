@@ -12,8 +12,8 @@ dependencies:
     sdk: flutter
   file_picker: ^8.1.2
   # Open-source PDF viewer (pdfium) for web, Android, iOS, Windows, macOS and Linux. No licence conditions.
-  # The range lets pub pick the newest version your Flutter supports.
-  pdfrx: ">=2.2.0 <4.0.0"
+  # Pinned to 2.x: the viewer uses its page-drawing API. Check before moving to 3.x.
+  pdfrx: ^2.4.8
 
 dev_dependencies:
   flutter_test:
