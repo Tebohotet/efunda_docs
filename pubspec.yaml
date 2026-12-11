@@ -1,0 +1,20 @@
+name: efunda_docs
+description: Secure documents for eFundaSA apps (Ilapha, DocSign, HR, ...) - pick and check files, track missing, expired and rejected papers, and view them only inside the app with a watermark. No storage inside; each app keeps its own data.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^8.1.2
+  # Open-source PDF viewer (pdfium) for web, Android, iOS, Windows, macOS and Linux. No licence conditions.
+  # The range lets pub pick the newest version your Flutter supports.
+  pdfrx: ">=2.2.0 <4.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
